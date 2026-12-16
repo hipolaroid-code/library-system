@@ -20,6 +20,10 @@ Vitest
 
 架空のデータを用いる。
 
+## Development
+
+This project is maintained using Git.
+
 
 
 
