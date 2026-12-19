@@ -5,12 +5,17 @@ node_modules/
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # Build output
 dist/
 
 # Database files
 *.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
 
 # Windows
 Thumbs.db
